@@ -1,0 +1,6 @@
+git config --global user.name  "iskidanenko"
+git config --global user.email "skidanenko.i@mail.ru"
+ 
+git config --global core.quotepath false
+git config --global core.autocrlf false
+git config --global core.safecrlf false
